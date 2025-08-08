@@ -1,7 +1,5 @@
 # Ring Attractor with Optogenetic Modeling
 
-Hey there! This project implements a comprehensive ring attractor neural network model with biologically realistic optogenetic stimulation capabilities. The model demonstrates emergent properties from architecture alone and provides tools for studying how optogenetic stimulation affects neural dynamics.
-
 ## Project Overview
 
 ### Core Features
